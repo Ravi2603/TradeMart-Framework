@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test_958_966(failed)">
+    <classes>
+      <class name="TestCases_958_966.TC_961">
+        <methods>
+          <include name="takeScreenshotOnFailure"/>
+          <include name="setupReport"/>
+          <include name="companyInfo"/>
+          <include name="getResult"/>
+          <include name="init"/>
+          <include name="generateReport"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases_958_966.TC_961 -->
+    </classes>
+  </test> <!-- Test_958_966(failed) -->
+</suite> <!-- Failed suite [Suite] -->

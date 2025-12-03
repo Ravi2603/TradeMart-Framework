@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="21" passed="21" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-03T15:22:44 IST" name="Suite" finished-at="2025-12-03T15:29:12 IST" duration-ms="388536">
+    <groups>
+    </groups>
+    <test started-at="2025-12-03T15:22:44 IST" name="Test_1_70" finished-at="2025-12-03T15:29:12 IST" duration-ms="388536">
+      <class name="TestCases_1_70.TC_67_Mobiles">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0]" started-at="2025-12-03T15:27:09 IST" name="init" finished-at="2025-12-03T15:27:17 IST" duration-ms="8613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0]" started-at="2025-12-03T15:27:17 IST" name="Menu" finished-at="2025-12-03T15:27:22 IST" duration-ms="4355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0]" started-at="2025-12-03T15:27:22 IST" name="getResult" finished-at="2025-12-03T15:27:22 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_67_Mobiles.Menu()[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0]" started-at="2025-12-03T15:27:22 IST" name="tearDown" finished-at="2025-12-03T15:27:22 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0]" started-at="2025-12-03T15:27:22 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:27:22 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_67_Mobiles.Menu()[pri:0, instance:TestCases_1_70.TC_67_Mobiles@4ec4f3a0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+      </class> <!-- TestCases_1_70.TC_67_Mobiles -->
+      <class name="TestCases_1_70.TC_18_19_FeatureProducts">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028]" started-at="2025-12-03T15:27:58 IST" name="init" finished-at="2025-12-03T15:28:07 IST" duration-ms="8593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="featureProducts()[pri:1, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028]" started-at="2025-12-03T15:28:07 IST" name="featureProducts" finished-at="2025-12-03T15:28:18 IST" duration-ms="11511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- featureProducts -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028]" started-at="2025-12-03T15:28:18 IST" name="getResult" finished-at="2025-12-03T15:28:18 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=featureProducts status=SUCCESS method=TC_18_19_FeatureProducts.featureProducts()[pri:1, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028]" started-at="2025-12-03T15:28:18 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:28:18 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=featureProducts status=SUCCESS method=TC_18_19_FeatureProducts.featureProducts()[pri:1, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_18_19_FeatureProducts@9597028]" started-at="2025-12-03T15:28:18 IST" name="tearDown" finished-at="2025-12-03T15:28:19 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_18_19_FeatureProducts -->
+      <class name="TestCases_1_70.TC_69to70_123">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d]" started-at="2025-12-03T15:26:34 IST" name="init" finished-at="2025-12-03T15:26:43 IST" duration-ms="9244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d]" started-at="2025-12-03T15:26:43 IST" name="Menu" finished-at="2025-12-03T15:26:52 IST" duration-ms="9085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d]" started-at="2025-12-03T15:26:52 IST" name="getResult" finished-at="2025-12-03T15:26:52 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_69to70_123.Menu()[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d]" started-at="2025-12-03T15:26:52 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:26:52 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_69to70_123.Menu()[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_69to70_123@6adbc9d]" started-at="2025-12-03T15:26:52 IST" name="tearDown" finished-at="2025-12-03T15:26:52 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_69to70_123 -->
+      <class name="TestCases_1_70.TC_40_42_AutoParts">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6]" started-at="2025-12-03T15:27:22 IST" name="init" finished-at="2025-12-03T15:27:30 IST" duration-ms="8600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6]" started-at="2025-12-03T15:27:30 IST" name="Menu" finished-at="2025-12-03T15:27:45 IST" duration-ms="14432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6]" started-at="2025-12-03T15:27:45 IST" name="getResult" finished-at="2025-12-03T15:27:45 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_40_42_AutoParts.Menu()[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6]" started-at="2025-12-03T15:27:45 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:27:45 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_40_42_AutoParts.Menu()[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_40_42_AutoParts@223191a6]" started-at="2025-12-03T15:27:45 IST" name="tearDown" finished-at="2025-12-03T15:27:45 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_40_42_AutoParts -->
+      <class name="TestCases_1_70.TC_20_24_HotProducts">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:37 IST" name="init" finished-at="2025-12-03T15:23:47 IST" duration-ms="10500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="hotProducts()[pri:1, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:47 IST" name="hotProducts" finished-at="2025-12-03T15:23:48 IST" duration-ms="368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hotProducts -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:48 IST" name="getResult" finished-at="2025-12-03T15:23:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hotProducts status=SUCCESS method=TC_20_24_HotProducts.hotProducts()[pri:1, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:48 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:23:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hotProducts status=SUCCESS method=TC_20_24_HotProducts.hotProducts()[pri:1, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method signature="image()[pri:2, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:48 IST" name="image" finished-at="2025-12-03T15:23:51 IST" duration-ms="3490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- image -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:51 IST" name="getResult" finished-at="2025-12-03T15:23:51 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=image status=SUCCESS method=TC_20_24_HotProducts.image()[pri:2, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:51 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:23:51 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=image status=SUCCESS method=TC_20_24_HotProducts.image()[pri:2, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_20_24_HotProducts@158d2680]" started-at="2025-12-03T15:23:51 IST" name="tearDown" finished-at="2025-12-03T15:23:51 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_20_24_HotProducts -->
+      <class name="TestCases_1_70.TC_43_51_Comp">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50]" started-at="2025-12-03T15:28:19 IST" name="init" finished-at="2025-12-03T15:28:33 IST" duration-ms="13928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50]" started-at="2025-12-03T15:28:33 IST" name="Menu" finished-at="2025-12-03T15:29:12 IST" duration-ms="39354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50]" started-at="2025-12-03T15:29:12 IST" name="getResult" finished-at="2025-12-03T15:29:12 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_43_51_Comp.Menu()[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50]" started-at="2025-12-03T15:29:12 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:29:12 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_43_51_Comp.Menu()[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_43_51_Comp@6069db50]" started-at="2025-12-03T15:29:12 IST" name="tearDown" finished-at="2025-12-03T15:29:12 IST" duration-ms="388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_43_51_Comp -->
+      <class name="TestCases_1_70.TC_25_29_LowMOQ">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:45 IST" name="init" finished-at="2025-12-03T15:27:54 IST" duration-ms="9317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="hotProducts()[pri:1, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:54 IST" name="hotProducts" finished-at="2025-12-03T15:27:55 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hotProducts -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:55 IST" name="getResult" finished-at="2025-12-03T15:27:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hotProducts status=SUCCESS method=TC_25_29_LowMOQ.hotProducts()[pri:1, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="image()[pri:2, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:55 IST" name="image" finished-at="2025-12-03T15:27:58 IST" duration-ms="3314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- image -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:55 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:27:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hotProducts status=SUCCESS method=TC_25_29_LowMOQ.hotProducts()[pri:1, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:58 IST" name="getResult" finished-at="2025-12-03T15:27:58 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=image status=SUCCESS method=TC_25_29_LowMOQ.image()[pri:2, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:58 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:27:58 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=image status=SUCCESS method=TC_25_29_LowMOQ.image()[pri:2, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_25_29_LowMOQ@49139829]" started-at="2025-12-03T15:27:58 IST" name="tearDown" finished-at="2025-12-03T15:27:58 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_25_29_LowMOQ -->
+      <class name="TestCases_1_70.TC_62_Drilling">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8]" started-at="2025-12-03T15:24:05 IST" name="init" finished-at="2025-12-03T15:24:16 IST" duration-ms="10982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8]" started-at="2025-12-03T15:24:16 IST" name="Menu" finished-at="2025-12-03T15:24:22 IST" duration-ms="5509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8]" started-at="2025-12-03T15:24:22 IST" name="getResult" finished-at="2025-12-03T15:24:22 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_62_Drilling.Menu()[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8]" started-at="2025-12-03T15:24:22 IST" name="tearDown" finished-at="2025-12-03T15:24:22 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8]" started-at="2025-12-03T15:24:22 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:24:22 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_62_Drilling.Menu()[pri:0, instance:TestCases_1_70.TC_62_Drilling@7f3b84b8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+      </class> <!-- TestCases_1_70.TC_62_Drilling -->
+      <class name="TestCases_1_70.TC_63_Minerals">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718]" started-at="2025-12-03T15:23:51 IST" name="init" finished-at="2025-12-03T15:24:00 IST" duration-ms="8228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718]" started-at="2025-12-03T15:24:00 IST" name="Menu" finished-at="2025-12-03T15:24:05 IST" duration-ms="5279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718]" started-at="2025-12-03T15:24:05 IST" name="getResult" finished-at="2025-12-03T15:24:05 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_63_Minerals.Menu()[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718]" started-at="2025-12-03T15:24:05 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:24:05 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_63_Minerals.Menu()[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_63_Minerals@77847718]" started-at="2025-12-03T15:24:05 IST" name="tearDown" finished-at="2025-12-03T15:24:05 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_63_Minerals -->
+      <class name="TestCases_1_70.TC_65_Electronics">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58]" started-at="2025-12-03T15:26:52 IST" name="init" finished-at="2025-12-03T15:27:02 IST" duration-ms="9355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58]" started-at="2025-12-03T15:27:02 IST" name="Menu" finished-at="2025-12-03T15:27:08 IST" duration-ms="6654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58]" started-at="2025-12-03T15:27:08 IST" name="getResult" finished-at="2025-12-03T15:27:08 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_65_Electronics.Menu()[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58]" started-at="2025-12-03T15:27:08 IST" name="tearDown" finished-at="2025-12-03T15:27:09 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58]" started-at="2025-12-03T15:27:08 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:27:08 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_65_Electronics.Menu()[pri:0, instance:TestCases_1_70.TC_65_Electronics@4550bb58] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+      </class> <!-- TestCases_1_70.TC_65_Electronics -->
+      <class name="TestCases_1_70.TC_52_58_ApparelandAccessories">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:22:44 IST" name="setupReport" finished-at="2025-12-03T15:22:44 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:22:44 IST" name="init" finished-at="2025-12-03T15:23:06 IST" duration-ms="21632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:23:06 IST" name="Menu" finished-at="2025-12-03T15:23:36 IST" duration-ms="30725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:23:36 IST" name="getResult" finished-at="2025-12-03T15:23:36 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_52_58_ApparelandAccessories.Menu()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:23:36 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:23:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_52_58_ApparelandAccessories.Menu()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:23:36 IST" name="tearDown" finished-at="2025-12-03T15:23:37 IST" duration-ms="279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="generateReport()[pri:0, instance:TestCases_1_70.TC_52_58_ApparelandAccessories@3a93b025]" started-at="2025-12-03T15:29:13 IST" name="generateReport" finished-at="2025-12-03T15:29:13 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateReport -->
+      </class> <!-- TestCases_1_70.TC_52_58_ApparelandAccessories -->
+      <class name="TestCases_1_70.TC_66_EdgedWeapons">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d]" started-at="2025-12-03T15:25:57 IST" name="init" finished-at="2025-12-03T15:26:06 IST" duration-ms="9340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d]" started-at="2025-12-03T15:26:06 IST" name="Menu" finished-at="2025-12-03T15:26:11 IST" duration-ms="4248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d]" started-at="2025-12-03T15:26:11 IST" name="getResult" finished-at="2025-12-03T15:26:11 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_66_EdgedWeapons.Menu()[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d]" started-at="2025-12-03T15:26:11 IST" name="tearDown" finished-at="2025-12-03T15:26:11 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d]" started-at="2025-12-03T15:26:11 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:26:11 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_66_EdgedWeapons.Menu()[pri:0, instance:TestCases_1_70.TC_66_EdgedWeapons@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+      </class> <!-- TestCases_1_70.TC_66_EdgedWeapons -->
+      <class name="TestCases_1_70.TC_59to61_Bags">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac]" started-at="2025-12-03T15:26:11 IST" name="init" finished-at="2025-12-03T15:26:20 IST" duration-ms="9390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac]" started-at="2025-12-03T15:26:20 IST" name="Menu" finished-at="2025-12-03T15:26:33 IST" duration-ms="13160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac]" started-at="2025-12-03T15:26:33 IST" name="getResult" finished-at="2025-12-03T15:26:33 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_59to61_Bags.Menu()[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac]" started-at="2025-12-03T15:26:33 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:26:33 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_59to61_Bags.Menu()[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_59to61_Bags@c8c12ac]" started-at="2025-12-03T15:26:33 IST" name="tearDown" finished-at="2025-12-03T15:26:34 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_59to61_Bags -->
+      <class name="TestCases_1_70.TC_30_39_Elec_Comp">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:02 IST" name="init" finished-at="2025-12-03T15:25:12 IST" duration-ms="9760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="submenus()[pri:1, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:12 IST" name="submenus" finished-at="2025-12-03T15:25:12 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submenus -->
+        <test-method signature="menu_products()[pri:2, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:12 IST" name="menu_products" finished-at="2025-12-03T15:25:57 IST" duration-ms="44670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- menu_products -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:12 IST" name="getResult" finished-at="2025-12-03T15:25:12 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=submenus status=SUCCESS method=TC_30_39_Elec_Comp.submenus()[pri:1, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:12 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:25:12 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=submenus status=SUCCESS method=TC_30_39_Elec_Comp.submenus()[pri:1, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:57 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:25:57 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=menu_products status=SUCCESS method=TC_30_39_Elec_Comp.menu_products()[pri:2, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:57 IST" name="getResult" finished-at="2025-12-03T15:25:57 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=menu_products status=SUCCESS method=TC_30_39_Elec_Comp.menu_products()[pri:2, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_30_39_Elec_Comp@5c33f1a9]" started-at="2025-12-03T15:25:57 IST" name="tearDown" finished-at="2025-12-03T15:25:57 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_30_39_Elec_Comp -->
+      <class name="TestCases_1_70.TC_68_BodyCare">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25]" started-at="2025-12-03T15:24:22 IST" name="init" finished-at="2025-12-03T15:24:30 IST" duration-ms="7828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25]" started-at="2025-12-03T15:24:30 IST" name="Menu" finished-at="2025-12-03T15:24:34 IST" duration-ms="4507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25]" started-at="2025-12-03T15:24:34 IST" name="getResult" finished-at="2025-12-03T15:24:34 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_68_BodyCare.Menu()[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25]" started-at="2025-12-03T15:24:34 IST" name="tearDown" finished-at="2025-12-03T15:24:34 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25]" started-at="2025-12-03T15:24:34 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:24:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_68_BodyCare.Menu()[pri:0, instance:TestCases_1_70.TC_68_BodyCare@57a3af25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+      </class> <!-- TestCases_1_70.TC_68_BodyCare -->
+      <class name="TestCases_1_70.TC_64_Printing">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4]" started-at="2025-12-03T15:24:44 IST" name="init" finished-at="2025-12-03T15:24:54 IST" duration-ms="9853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="Menu()[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4]" started-at="2025-12-03T15:24:54 IST" name="Menu" finished-at="2025-12-03T15:25:02 IST" duration-ms="8023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menu -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4]" started-at="2025-12-03T15:25:02 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:25:02 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_64_Printing.Menu()[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4]" started-at="2025-12-03T15:25:02 IST" name="getResult" finished-at="2025-12-03T15:25:02 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Menu status=SUCCESS method=TC_64_Printing.Menu()[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_64_Printing@7f0eb4b4]" started-at="2025-12-03T15:25:02 IST" name="tearDown" finished-at="2025-12-03T15:25:02 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases_1_70.TC_64_Printing -->
+      <class name="TestCases_1_70.TC_1_17_HomePage">
+        <test-method is-config="true" signature="init()[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:34 IST" name="init" finished-at="2025-12-03T15:24:43 IST" duration-ms="8605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="menus()[pri:1, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:43 IST" name="menus" finished-at="2025-12-03T15:24:44 IST" duration-ms="591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- menus -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="getResult" finished-at="2025-12-03T15:24:44 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=menus status=SUCCESS method=TC_1_17_HomePage.menus()[pri:1, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:24:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=menus status=SUCCESS method=TC_1_17_HomePage.menus()[pri:1, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method signature="featuredProducts()[pri:2, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="featuredProducts" finished-at="2025-12-03T15:24:44 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- featuredProducts -->
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="takeScreenshotOnFailure" finished-at="2025-12-03T15:24:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=featuredProducts status=SUCCESS method=TC_1_17_HomePage.featuredProducts()[pri:2, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="tearDown" finished-at="2025-12-03T15:24:44 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77]" started-at="2025-12-03T15:24:44 IST" name="getResult" finished-at="2025-12-03T15:24:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=featuredProducts status=SUCCESS method=TC_1_17_HomePage.featuredProducts()[pri:2, instance:TestCases_1_70.TC_1_17_HomePage@2b662a77] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- TestCases_1_70.TC_1_17_HomePage -->
+    </test> <!-- Test_1_70 -->
+  </suite> <!-- Suite -->
+</testng-results>

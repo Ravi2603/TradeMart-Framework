@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test_1_70">
+    <classes>
+      <class name="TestCases_1_70.TC_52_58_ApparelandAccessories"/>
+      <class name="TestCases_1_70.TC_20_24_HotProducts"/>
+      <class name="TestCases_1_70.TC_63_Minerals"/>
+      <class name="TestCases_1_70.TC_62_Drilling"/>
+      <class name="TestCases_1_70.TC_68_BodyCare"/>
+      <class name="TestCases_1_70.TC_1_17_HomePage"/>
+      <class name="TestCases_1_70.TC_64_Printing"/>
+      <class name="TestCases_1_70.TC_30_39_Elec_Comp"/>
+      <class name="TestCases_1_70.TC_66_EdgedWeapons"/>
+      <class name="TestCases_1_70.TC_59to61_Bags"/>
+      <class name="TestCases_1_70.TC_69to70_123"/>
+      <class name="TestCases_1_70.TC_65_Electronics"/>
+      <class name="TestCases_1_70.TC_67_Mobiles"/>
+      <class name="TestCases_1_70.TC_40_42_AutoParts"/>
+      <class name="TestCases_1_70.TC_25_29_LowMOQ"/>
+      <class name="TestCases_1_70.TC_18_19_FeatureProducts"/>
+      <class name="TestCases_1_70.TC_43_51_Comp"/>
+    </classes>
+  </test> <!-- Test_1_70 -->
+</suite> <!-- Suite -->

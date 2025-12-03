@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test_71_92">
+    <classes>
+      <class name="TestCases_71_92.TC_79"/>
+      <class name="TestCases_71_92.TC_78"/>
+      <class name="TestCases_71_92.TC_89"/>
+      <class name="TestCases_71_92.TC_77"/>
+      <class name="TestCases_71_92.TC_88"/>
+      <class name="TestCases_71_92.TC_76"/>
+      <class name="TestCases_71_92.TC_87"/>
+      <class name="TestCases_71_92.TC_75"/>
+      <class name="TestCases_71_92.TC_86"/>
+      <class name="TestCases_71_92.TC_74"/>
+      <class name="TestCases_71_92.TC_85"/>
+      <class name="TestCases_71_92.TC_73"/>
+      <class name="TestCases_71_92.TC_84"/>
+      <class name="TestCases_71_92.TC_72"/>
+      <class name="TestCases_71_92.TC_83"/>
+      <class name="TestCases_71_92.TC_82"/>
+      <class name="TestCases_71_92.TC_71"/>
+      <class name="TestCases_71_92.TC_81"/>
+      <class name="TestCases_71_92.TC_92"/>
+      <class name="TestCases_71_92.TC_80"/>
+      <class name="TestCases_71_92.TC_91"/>
+      <class name="TestCases_71_92.TC_90"/>
+    </classes>
+  </test> <!-- Test_71_92 -->
+</suite> <!-- Suite -->

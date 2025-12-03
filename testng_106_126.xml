@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test_106_126">
+    <classes>
+      <class name="TestCases_106_126.TC_106"/>
+      <class name="TestCases_106_126.TC_117"/>
+      <class name="TestCases_106_126.TC_107"/>
+      <class name="TestCases_106_126.TC_118"/>
+      <class name="TestCases_106_126.TC_108"/>
+      <class name="TestCases_106_126.TC_119"/>
+      <class name="TestCases_106_126.TC_109"/>
+      <class name="TestCases_106_126.TC_120"/>
+      <class name="TestCases_106_126.TC_110"/>
+      <class name="TestCases_106_126.TC_121"/>
+      <class name="TestCases_106_126.TC_111"/>
+      <class name="TestCases_106_126.TC_122"/>
+      <class name="TestCases_106_126.TC_112"/>
+      <class name="TestCases_106_126.TC_123"/>
+      <class name="TestCases_106_126.TC_113"/>
+      <class name="TestCases_106_126.TC_124"/>
+      <class name="TestCases_106_126.TC_114"/>
+      <class name="TestCases_106_126.TC_125"/>
+      <class name="TestCases_106_126.TC_115"/>
+      <class name="TestCases_106_126.TC_126"/>
+      <class name="TestCases_106_126.TC_116"/>
+    </classes>
+  </test> <!-- Test_106_126 -->
+</suite> <!-- Suite -->
